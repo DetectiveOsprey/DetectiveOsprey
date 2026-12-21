@@ -8,12 +8,13 @@
       I know Python and C++, and I'm currently learning HTML, CSS, and JavaScript.</p>
   <h2>My Projects</h2>
     <ul>
-        <li><a href="https://detectiveosprey.github.io">my main website</a></li>
+        <li><a href="https://detectiveosprey.github.io">My main website</a></li>
+        <li><a href="https://nomorekneecaps.github.io">No More Kneecaps</a></li>
     </ul>
  <h2>Humans I Know</h2>
     <ul>
-      <li>my web design bestie <a href="https://github.com/Jacki3H">@Jacki3H</a> has an awesome website</li>
-      <li>more friends! <a href="https://github.com/TXD-Y">@TXD-Y</a>, <a href="https://github.com/blstrawb">@blstrawb</a>, <a href="https://github.com/seanfair06">@seanfair06</a>, <a href="https://github.com/delightfulhumanoidrobot">@delightfulhumanoidrobot</a>, <a href="https://github.com/camerontemin012">@camerontemin012</a> (the bum)</li>
-      <li>my web design teacher <a href="https://github.com/cj0ne5">@cj0ne5</a></li>
+      <li>My web design bestie <a href="https://github.com/Jacki3H">@Jacki3H</a> has an awesome website</li>
+      <li>More friends! <a href="https://github.com/TXD-Y">@TXD-Y</a>, <a href="https://github.com/blstrawb">@blstrawb</a>, <a href="https://github.com/seanfair06">@seanfair06</a>, <a href="https://github.com/delightfulhumanoidrobot">@delightfulhumanoidrobot</a>, <a href="https://github.com/camerontemin012">@camerontemin012</a> (the bum)</li>
+      <li>My web design teacher <a href="https://github.com/cj0ne5">@cj0ne5</a></li>
     </ul>
 </html>
