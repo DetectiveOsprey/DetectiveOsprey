@@ -6,6 +6,7 @@
       I like birds (specifically owls and puffins), art, nature, <em>Project Hail Mary</em>, Halloween, photography, my friends, Civil Air Patrol, baking, coding, making short films, sewing, my dog, and (unnecessarily large amounts of) CSS. 
       <br><br>
       I know Python and C++, and I'm currently learning HTML, CSS, and JavaScript.</p>
+      <p>I, too, am a novice maxx chud who attends Chudlington Tech.</p>
   <h2>My Projects</h2>
     <ul>
         <li><a href="https://detectiveosprey.github.io">My main website</a></li>
